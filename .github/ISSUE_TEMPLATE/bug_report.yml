@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in a denialwm-extras plugin does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Problems in Denial itself go to https://github.com/denialwm/denial/issues.
+  - type: input
+    id: version
+    attributes:
+      label: Denial version
+      description: The version your package manager shows for Denial.
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution
+      placeholder: Arch, Fedora 43, NixOS 26.05…
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant lines from `journalctl --user -b` or the plugin's Settings row.
+      render: text

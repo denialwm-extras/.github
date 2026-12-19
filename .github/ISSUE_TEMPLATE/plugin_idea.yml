@@ -1,0 +1,14 @@
+name: Plugin idea
+description: Suggest a new plugin for denialwm-extras.
+labels: [plugin idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the plugin do
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it does not fit Denial or its official plugins

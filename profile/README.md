@@ -30,20 +30,13 @@ flowchart TB
 
 ## Plugins
 
-<table>
-<tr>
-<td width="33%" valign="top">
+| Plugin | What it does |
+|---|---|
+| [`denial_default_apps`](https://github.com/denialwm-extras/denial_default_apps) | Default applications in one place: browser, file manager, viewers and players, plus the open/save dialog. |
 
-### Default applications
-`denial_default_apps` · **new**
-
-Default applications in one place: browser, file manager, viewers and players, plus the open/save dialog.
-
-[Source](https://github.com/denialwm-extras/denial_default_apps)
-
-</td>
-</tr>
-</table>
+Each plugin lives in its own repository, named after its Dart package, with
+the package at the root. Its README covers what it changes on your system and
+how to undo it.
 
 ## Official Denial plugins (upstream)
 
@@ -55,28 +48,31 @@ live in [denialwm/denial-plugins](https://github.com/denialwm/denial-plugins):
 
 ## Install
 
-From a terminal, with Denial running, one line installs the plugin and applies
+From a terminal, with Denial running, one line installs a plugin and applies
 it:
 
 ```sh
 denial-plugins add https://github.com/denialwm-extras/denial_default_apps.git && denial-plugins apply
 ```
 
-An official Denial plugin from the catalog, by name:
+Use the same line with another plugin's repository URL from the table above.
+An official Denial plugin from the catalog is added by name:
 
 ```sh
 denial-plugins add denial_taskbar && denial-plugins apply
 ```
 
-Every plugin here is a single Dart package at the root of its own Git
-repository, so `--path` is not needed. `denial-plugins undo` goes back to the
-plugins that ran before.
+`--path` is never needed here, since every package sits at the root of its
+repository. `denial-plugins remove <package> && denial-plugins apply` takes a
+plugin out again, and `denial-plugins undo` goes back to the plugins that ran
+before.
 
 ## Where to go
 
 | You want to | Go to |
 |---|---|
-| Report a problem with a plugin from this organization | [Issues](https://github.com/denialwm-extras/denial_default_apps/issues) |
+| Report a problem with a plugin from this organization | The **Issues** tab of that plugin's repository |
+| Suggest a new plugin | [Plugin ideas](https://github.com/denialwm-extras/.github/issues/new?template=plugin_idea.yml) |
 | Report something wrong in Denial itself | [Denial issues](https://github.com/denialwm/denial/issues) |
 | Write your own plugin | [Plugin development guide](https://github.com/denialwm/denial-plugins/blob/main/docs/DEVELOPMENT.md) |
 
