@@ -34,7 +34,7 @@ flowchart TB
 |---|---|
 | [`denial_default_apps`](https://github.com/denialwm-extras/denial_default_apps) | Default applications in one place: browser, file manager, viewers and players, plus the open/save dialog. |
 | [`denial_launcher_plus`](https://github.com/denialwm-extras/denial_launcher_plus) | A new app launcher: a big app grid or a short Rofi-style list, with favorites and settings inside. Replaces the standard launcher. |
-| [`denial_gaps`](https://github.com/denialwm-extras/denial_gaps) | Window gaps: Ctrl+T adds space between windows and opens a glass panel in the middle of the screen to set it, from 0 to 64 px. Off puts your old space back. |
+| [`denial_gaps`](https://github.com/denialwm-extras/denial_gaps) | Window gaps: a configurable shortcut opens a central glass panel to adjust spacing from 0 to 64 px. Super+G is recommended; configure it in Denial Settings → Shortcuts. Off restores your previous spacing. |
 
 Each plugin lives in its own repository, named after its Dart package, with
 the package at the root. Its README covers what it changes on your system and
