@@ -36,9 +36,11 @@ flowchart TB
 | [`denial_launcher_plus`](https://github.com/denialwm-extras/denial_launcher_plus) | A new app launcher: a big app grid or a short Rofi-style list, with favorites and settings inside. Replaces the standard launcher. |
 | [`denial_gaps`](https://github.com/denialwm-extras/denial_gaps) | Window gaps: a configurable shortcut opens a central glass panel to adjust spacing from 0 to 64 px. Super+G is recommended; configure it in Denial Settings → Shortcuts. Off restores your previous spacing. |
 | [`denial_workspaces`](https://github.com/denialwm-extras/denial_workspaces) | Workspaces panel: see and switch workspaces, add one (up to 9) or remove the last one when it is empty. Shortcuts are set in Settings → Workspaces. |
+| [Denial Nook Bar](https://github.com/denialwm-extras/denial-nook-bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. The plugin ID is `denial_sidebar`. |
 
-Each plugin lives in its own repository, named after its Dart package, with
-the package at the root. Its README covers what it changes on your system and
+Each plugin lives in its own repository, with the package at the root. The
+repository is named after its Dart package, except Denial Nook Bar, whose
+package is `denial_sidebar`. Its README covers what it changes on your system and
 how to undo it.
 
 ## Official Denial plugins (upstream)
