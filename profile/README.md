@@ -38,6 +38,7 @@ flowchart TB
 | [`denial_workspaces`](https://github.com/denialwm-extras/denial_workspaces) | Workspaces panel: see and switch workspaces, add one (up to 9) or remove the last one when it is empty. Shortcuts are set in Settings → Workspaces. |
 | [Denial Nook Bar](https://github.com/denialwm-extras/denial-nook-bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. The plugin ID is `denial_sidebar`. |
 | [`denial_flexbar`](https://github.com/denialwm-extras/denial_flexbar) | Flex Bar: configurable bars on any side of the screen, a media panel with ropes that move with the sound, and a task manager. Colors and glass follow your theme. Replaces the standard top bar. |
+| [Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings) | A separate Settings app with a desktop layout, a phone view and a free accent colour picker. It is an app, not a one-line plugin: build and install it as its README says. |
 
 Each plugin lives in its own repository, with the package at the root. The
 repository is named after its Dart package, except Denial Nook Bar, whose
