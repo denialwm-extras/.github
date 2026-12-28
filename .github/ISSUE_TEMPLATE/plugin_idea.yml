@@ -1,5 +1,5 @@
 name: Plugin idea
-description: Suggest a new plugin for denialwm-extras.
+description: Suggest a new plugin for Licorice Plugins.
 labels: [plugin idea]
 body:
   - type: textarea

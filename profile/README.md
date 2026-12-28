@@ -1,4 +1,9 @@
-<p align="center"><strong>Licorice Plugins</strong></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/licorice-lockup-stacked-dark.svg">
+    <img src="images/licorice-lockup-stacked.svg" width="320" alt="Licorice Plugins">
+  </picture>
+</p>
 
 <p align="center"><strong>vibeslop plugins I made for denialwm for general purposes/ricing</strong></p>
 
@@ -36,14 +41,15 @@ flowchart TB
 | [Launcher+ for Denial](https://github.com/licorice-plugins/licorice_launcher_plus) | A new app launcher: a big app grid or a short Rofi-style list, with favorites and settings inside. Replaces the standard launcher. |
 | [Window Gaps for Denial](https://github.com/licorice-plugins/licorice_gaps) | A configurable shortcut opens a central glass panel to adjust spacing from 0 to 64 px. Super+G is recommended; configure it in Denial Settings → Shortcuts. Off restores your previous spacing. |
 | [Workspaces for Denial](https://github.com/licorice-plugins/licorice_workspaces) | A panel to see and switch workspaces, add one (up to 9) or remove the last one when it is empty. Shortcuts are set in Settings → Workspaces. |
-| [Nook Bar for Denial](https://github.com/licorice-plugins/licorice_nook_bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. The plugin ID is `denial_sidebar`. |
+| [Nook Bar for Denial](https://github.com/licorice-plugins/licorice_nook_bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. |
 | [Flex Bar for Denial](https://github.com/licorice-plugins/licorice_flexbar) | Configurable bars on any side of the screen, a media panel with ropes that move with the sound, and a task manager. Colors and glass follow your theme. Replaces the standard top bar. |
 | [Desktop Settings for Denial](https://github.com/licorice-plugins/licorice_desktop_settings) | A separate Settings app with a desktop layout, a phone view and a free accent colour picker. It is an app, not a one-line plugin: build and install it as its README says. |
 
 Each plugin lives in its own repository, with the package at the root. The
-rename to Licorice is in progress: package names, used in commands and
-shortcuts, still start with `denial_` (the Nook Bar is `denial_sidebar`). Each
-README covers what the plugin changes on your system and how to undo it.
+repository is named after its package, the name that commands and shortcuts
+use. If you installed a plugin while its package still started with `denial_`,
+the upgrade section of its README has the command to move to the new one. Each
+README also covers what the plugin changes on your system and how to undo it.
 
 ## Screenshots
 

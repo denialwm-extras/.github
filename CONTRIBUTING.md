@@ -1,4 +1,4 @@
-# Contributing to denialwm-extras
+# Contributing to Licorice Plugins
 
 Each plugin is its own repository. Report problems and send changes to that
 repository; this one holds the organization profile and the shared issue and
@@ -10,8 +10,11 @@ messages and issues. A plugin may translate its own interface.
 ## Adding a plugin
 
 1. Create a public repository named after the Dart package, such as
-   `denial_<name>`, with the package at its root (`pubspec.yaml` at the top),
-   so `denial-plugins add <repository URL>` works without `--path`.
+   `licorice_<name>`, with the package at its root (`pubspec.yaml` at the top),
+   so `denial-plugins add <repository URL>` works without `--path`. No
+   repository, package or plugin name starts with "Denial"; the display name is
+   "<Name> for Denial". See the
+   [trademark policy](https://github.com/denialwm/denial/blob/main/TRADEMARKS.md).
 2. Use the public Denial SDK only, commit SDK version constraints and never
    machine-local paths or `pubspec_overrides.yaml`. Ignore `.dart_tool/`,
    `build/` and `pubspec.lock`.
@@ -22,7 +25,7 @@ messages and issues. A plugin may translate its own interface.
    below.
 5. Repository settings: a one-line description, the topics `denial`,
    `denialwm`, `denial-plugin`, `wayland`, `flutter`, `dart` plus a few about
-   what it does, homepage `https://github.com/denialwm-extras`, Issues on,
+   what it does, homepage `https://github.com/licorice-plugins`, Issues on,
    Wiki and Projects off.
 6. Add a row to the **Plugins** table in `profile/README.md` here and pin the
    repository on the organization page.

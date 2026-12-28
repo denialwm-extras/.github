@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in a denialwm-extras plugin does not work as described.
+description: Something in one of the Licorice Plugins does not work as described.
 labels: [bug]
 body:
   - type: markdown
