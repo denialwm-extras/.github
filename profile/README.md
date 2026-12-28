@@ -10,6 +10,7 @@
 <p align="center">
   <a href="#plugins">Plugins</a> ·
   <a href="#install">Install</a> ·
+  <a href="#support">Support</a> ·
   <a href="https://github.com/denialwm/denial">Denial</a> ·
   <a href="https://github.com/denialwm/denial-plugins/blob/main/docs/DEVELOPMENT.md">Write a plugin</a>
 </p>
@@ -98,6 +99,19 @@ denial-plugins add denial_taskbar && denial-plugins apply
 repository. `denial-plugins remove <package> && denial-plugins apply` takes a
 plugin out again, and `denial-plugins undo` goes back to the plugins that ran
 before.
+
+## Support
+
+If you want to help me make more things, keep the plugins updated and fix
+bugs, the only way is helping me with the tokens :P
+
+**USDT on TRON (TRC20)**
+
+```text
+TYtT99y22jHUGT54Tfe11yzdqaQKxtHYh9
+```
+
+Send only USDT on the TRON network to this address.
 
 ## Where to go
 
