@@ -1,4 +1,4 @@
-<p align="center"><strong>denialwm-extras</strong></p>
+<p align="center"><strong>Licorice Plugins</strong></p>
 
 <p align="center"><strong>vibeslop plugins I made for denialwm for general purposes/ricing</strong></p>
 
@@ -32,18 +32,18 @@ flowchart TB
 
 | Plugin | What it does |
 |---|---|
-| [`denial_default_apps`](https://github.com/denialwm-extras/denial_default_apps) | Default applications in one place: browser, file manager, viewers and players, plus the open/save dialog. |
-| [`denial_launcher_plus`](https://github.com/denialwm-extras/denial_launcher_plus) | A new app launcher: a big app grid or a short Rofi-style list, with favorites and settings inside. Replaces the standard launcher. |
-| [`denial_gaps`](https://github.com/denialwm-extras/denial_gaps) | Window gaps: a configurable shortcut opens a central glass panel to adjust spacing from 0 to 64 px. Super+G is recommended; configure it in Denial Settings → Shortcuts. Off restores your previous spacing. |
-| [`denial_workspaces`](https://github.com/denialwm-extras/denial_workspaces) | Workspaces panel: see and switch workspaces, add one (up to 9) or remove the last one when it is empty. Shortcuts are set in Settings → Workspaces. |
-| [Denial Nook Bar](https://github.com/denialwm-extras/denial-nook-bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. The plugin ID is `denial_sidebar`. |
-| [`denial_flexbar`](https://github.com/denialwm-extras/denial_flexbar) | Flex Bar: configurable bars on any side of the screen, a media panel with ropes that move with the sound, and a task manager. Colors and glass follow your theme. Replaces the standard top bar. |
-| [Denial Desktop Settings](https://github.com/denialwm-extras/denial_desktop_settings) | A separate Settings app with a desktop layout, a phone view and a free accent colour picker. It is an app, not a one-line plugin: build and install it as its README says. |
+| [Default Apps for Denial](https://github.com/licorice-plugins/licorice_default_apps) | Default applications in one place: browser, file manager, viewers and players, plus the open/save dialog. |
+| [Launcher+ for Denial](https://github.com/licorice-plugins/licorice_launcher_plus) | A new app launcher: a big app grid or a short Rofi-style list, with favorites and settings inside. Replaces the standard launcher. |
+| [Window Gaps for Denial](https://github.com/licorice-plugins/licorice_gaps) | A configurable shortcut opens a central glass panel to adjust spacing from 0 to 64 px. Super+G is recommended; configure it in Denial Settings → Shortcuts. Off restores your previous spacing. |
+| [Workspaces for Denial](https://github.com/licorice-plugins/licorice_workspaces) | A panel to see and switch workspaces, add one (up to 9) or remove the last one when it is empty. Shortcuts are set in Settings → Workspaces. |
+| [Nook Bar for Denial](https://github.com/licorice-plugins/licorice_nook_bar) | A sidebar from the left edge: system controls, notifications, media with opt-in lyrics, calendar, tasks and timers, screenshots and screen recording. The plugin ID is `denial_sidebar`. |
+| [Flex Bar for Denial](https://github.com/licorice-plugins/licorice_flexbar) | Configurable bars on any side of the screen, a media panel with ropes that move with the sound, and a task manager. Colors and glass follow your theme. Replaces the standard top bar. |
+| [Desktop Settings for Denial](https://github.com/licorice-plugins/licorice_desktop_settings) | A separate Settings app with a desktop layout, a phone view and a free accent colour picker. It is an app, not a one-line plugin: build and install it as its README says. |
 
 Each plugin lives in its own repository, with the package at the root. The
-repository is named after its Dart package, except Denial Nook Bar, whose
-package is `denial_sidebar`. Its README covers what it changes on your system and
-how to undo it.
+rename to Licorice is in progress: package names, used in commands and
+shortcuts, still start with `denial_` (the Nook Bar is `denial_sidebar`). Each
+README covers what the plugin changes on your system and how to undo it.
 
 ## Screenshots
 
@@ -51,16 +51,16 @@ Real captures. Click one to open its repository.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_default_apps"><img src="images/denial_default_apps-default-apps.png" alt="Default Apps: Default applications in one place"></a><br><strong>Default Apps</strong><br>Default applications in one place</td>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_launcher_plus"><img src="images/denial_launcher_plus-app-grid.png" alt="Launcher+: The App grid, with search, tabs and suggested apps"></a><br><strong>Launcher+</strong><br>The App grid, with search, tabs and suggested apps</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_default_apps"><img src="images/denial_default_apps-default-apps.png" alt="Default Apps: Default applications in one place"></a><br><strong>Default Apps</strong><br>Default applications in one place</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_launcher_plus"><img src="images/denial_launcher_plus-app-grid.png" alt="Launcher+: The App grid, with search, tabs and suggested apps"></a><br><strong>Launcher+</strong><br>The App grid, with search, tabs and suggested apps</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_workspaces"><img src="images/denial_workspaces-settings.png" alt="Workspaces: Its settings page, with the three shortcuts"></a><br><strong>Workspaces</strong><br>Its settings page, with the three shortcuts</td>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial-nook-bar"><img src="images/denial-nook-bar-first-page.png" width="280" alt="Denial Nook Bar: The first page of the sidebar"></a><br><strong>Denial Nook Bar</strong><br>The first page of the sidebar</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_workspaces"><img src="images/denial_workspaces-settings.png" alt="Workspaces: Its settings page, with the three shortcuts"></a><br><strong>Workspaces</strong><br>Its settings page, with the three shortcuts</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_nook_bar"><img src="images/denial-nook-bar-first-page.png" width="280" alt="Nook Bar for Denial: The first page of the sidebar"></a><br><strong>Nook Bar for Denial</strong><br>The first page of the sidebar</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_flexbar"><img src="images/denial_flexbar-settings.png" alt="Flex Bar: Its settings page: style, background and shapes"></a><br><strong>Flex Bar</strong><br>Its settings page: style, background and shapes</td>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_desktop_settings"><img src="images/denial_desktop_settings-quick.png" alt="Denial Desktop Settings: The Quick page"></a><br><strong>Denial Desktop Settings</strong><br>The Quick page</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_flexbar"><img src="images/denial_flexbar-settings.png" alt="Flex Bar: Its settings page: style, background and shapes"></a><br><strong>Flex Bar</strong><br>Its settings page: style, background and shapes</td>
+<td width="50%" valign="top"><a href="https://github.com/licorice-plugins/licorice_desktop_settings"><img src="images/denial_desktop_settings-quick.png" alt="Desktop Settings for Denial: The Quick page"></a><br><strong>Desktop Settings for Denial</strong><br>The Quick page</td>
 </tr>
 </table>
 
@@ -78,7 +78,7 @@ From a terminal, with Denial running, one line installs a plugin and applies
 it:
 
 ```sh
-denial-plugins add https://github.com/denialwm-extras/denial_default_apps.git && denial-plugins apply
+denial-plugins add https://github.com/licorice-plugins/licorice_default_apps.git && denial-plugins apply
 ```
 
 Use the same line with another plugin's repository URL from the table above.
@@ -98,11 +98,11 @@ before.
 | You want to | Go to |
 |---|---|
 | Report a problem with a plugin from this organization | The **Issues** tab of that plugin's repository |
-| Suggest a new plugin | [Plugin ideas](https://github.com/denialwm-extras/.github/issues/new?template=plugin_idea.yml) |
+| Suggest a new plugin | [Plugin ideas](https://github.com/licorice-plugins/.github/issues/new?template=plugin_idea.yml) |
 | Report something wrong in Denial itself | [Denial issues](https://github.com/denialwm/denial/issues) |
 | Write your own plugin | [Plugin development guide](https://github.com/denialwm/denial-plugins/blob/main/docs/DEVELOPMENT.md) |
 
-<p align="center"><sub>denialwm-extras is not affiliated with the Denial project.
+<p align="center"><sub>Licorice Plugins is not affiliated with the Denial project.
 Denial™ and the Denial logo are trademarks of Doctor Logix.
 <a href="https://github.com/denialwm/denial/blob/main/TRADEMARKS.md">Trademark policy</a>.
 Plugins here are GPL-3.0-only; see each repository LICENSE.</sub></p>
