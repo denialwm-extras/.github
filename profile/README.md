@@ -56,7 +56,7 @@ Real captures. Click one to open its repository.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_workspaces"><img src="images/denial_workspaces-settings.png" alt="Workspaces: Its settings page, with the three shortcuts"></a><br><strong>Workspaces</strong><br>Its settings page, with the three shortcuts</td>
-<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial-nook-bar"><img src="images/denial-nook-bar-controls.png" alt="Denial Nook Bar: Sliders and quick buttons"></a><br><strong>Denial Nook Bar</strong><br>Sliders and quick buttons</td>
+<td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial-nook-bar"><img src="images/denial-nook-bar-first-page.png" width="280" alt="Denial Nook Bar: The first page of the sidebar"></a><br><strong>Denial Nook Bar</strong><br>The first page of the sidebar</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/denialwm-extras/denial_flexbar"><img src="images/denial_flexbar-settings.png" alt="Flex Bar: Its settings page: style, background and shapes"></a><br><strong>Flex Bar</strong><br>Its settings page: style, background and shapes</td>
